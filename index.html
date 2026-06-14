@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOSTRA</title>
+
+    <!-- LINKING STYLE.CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- LINKING GOOLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ole&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+
+    <!-- LIMKING TAILWIND CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+
+    <!-- LINKING FONTAWSOME CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        referrerpolicy="no-referrer" />
+
+
+
+</head>
+
+<body>
+
+    <!-- POPUP NAV -->
+    <section class="popup_nav text-center bg-indigo-700 flex justify-evenly text-white gap-3 items-center p-2"
+        id="popup_nav">
+
+        <h1 class="m-0 text-center text-sm md:text-3xl">Sign Up and </h1>
+
+        <b class="text-sm md:text-3xl font-bold">GET 20% OFF</b>
+
+        <button
+            class="text-sm md:text-2xl cursor-pointer border-2 hover:bg-amber-300 transition-all duration-300 border-black p-1 rounded-2xl font-bold"><a
+                href="singup.html">SING UP</a></button>
+
+        <SPAN class="text-sm md:text-2xl cursor-pointer font-bold hover:text-blue-500" id="close-popup">X</SPAN>
+
+    </section>
+
+
+    <!-- NAV BAR -->
+    <nav class="flex justify-between p-4 items-center" id="navbar">
+
+        <div>
+            <h1 class="text-2xl font-bold">Nostra</h1>
+        </div>
+
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="menu-bar size-8 flex cursor-pointer  md:hidden" id="">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+
+        <ul class="hidden md:flex gap-8 text-black">
+            <li class="activeElem ">Home</li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- SIDE_NAV -->
+    <div class="side_nav transition-all duration-500 md:hidden">
+        <div class="p-4 flex justify-end">
+            <span class="font-bold cursor-pointer text-white" id="close_pop">x</span>
+        </div>
+        <ul class="flex flex-col justify-center items-center h-full gap-8 text-white">
+            <span>
+                <li class="activeElem ">Home</li>
+            </span>
+            <span>
+                <li><a href="collection.html">Collections</a></li>
+            </span>
+            <span>
+                <li><a href="contact.html">Contact Us</a></li>
+            </span>
+        </ul>
+
+        </nav>
+    </div>
+    <!---->
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero_container px-4" id="hero_container">
+            <img class="rounded" src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/others/slider-one.jpg"
+                alt="">
+
+
+            <div class="hero_heading flex items-center text-white gap-5 flex-col justify-center p-2"
+                style="width: 100%;">
+                <h1 class="text-1xl md:text-5xl lg:text-8xl font-extrabold text-white">Level up your style with our</h1>
+                <div class="flex items-center justify-between" style="max-width: 100%; min-width: 90%;">
+
+                    <div class="hero_left">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-16">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
+                        </svg>
+
+                    </div>
+
+                    <div class="hero_center">
+                        <p>Summer Collection</p>
+                        <button class="border border-black bg-white text-black p-2 rounded">Shop Now➜</button>
+                    </div>
+
+                    <div class="hero_rigth">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-16 ">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                        </svg>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- BRANDS -->
+    <section id="branding">
+        <div class="branding p-4 mt-10">
+            <div class="branding_head">
+                <h1 class="text-2xl font-extrabold">Brands</h1>
+            </div>
+
+            <div class="brands flex justify-evenly items-center mt-4 w-full">
+
+                <div class="brand flex-1 flex flex-col items-center">
+                    <img class="w-6 sm:w-8 md:w-12 lg:w-16"
+                        src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/behance.png">
+                    <h2 class="text-[8px] sm:text-[10px] md:text-lg">PUMA</h2>
+                </div>
+
+                <div class="brand flex-1 flex flex-col items-center">
+                    <img class="w-6 sm:w-8 md:w-12 lg:w-16"
+                        src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/adidas.png">
+                    <h2 class="text-[8px] sm:text-[10px] md:text-lg">ADIDAS</h2>
+                </div>
+
+                <div class="brand flex-1 flex flex-col items-center">
+                    <img class="w-6 sm:w-8 md:w-12 lg:w-16"
+                        src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/simple.png">
+                    <h2 class="text-[8px] sm:text-[10px] md:text-lg">SIMPLE</h2>
+                </div>
+
+                <div class="brand flex-1 flex flex-col items-center">
+                    <img class="w-6 sm:w-8 md:w-12 lg:w-16"
+                        src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/leaves.png">
+                    <h2 class="text-[8px] sm:text-[10px] md:text-lg">LEAVES</h2>
+                </div>
+
+                <div class="brand flex-1 flex flex-col items-center">
+                    <img class="w-6 sm:w-8 md:w-12 lg:w-16"
+                        src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/behance.png">
+                    <h2 class="text-[8px] sm:text-[10px] md:text-lg">BEHANCE</h2>
+                </div>
+
+                <div class="brand flex-1 flex flex-col items-center">
+                    <img class="w-6 sm:w-8 md:w-12 lg:w-16"
+                        src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/twitch.png">
+                    <h2 class="text-[8px] sm:text-[10px] md:text-lg">TWITCH</h2>
+                </div>
+
+                <div class="brand flex-1 flex flex-col items-center">
+                    <img class="w-6 sm:w-8 md:w-12 lg:w-16"
+                        src="https://prod-assets.nike.in/NIKE/nes-nike-reloaded-svc/static/assets/images/nike-logo-192x192.svg">
+                    <h2 class="text-[8px] sm:text-[10px] md:text-lg">NIKE</h2>
+                </div>
+
+            </div>
+
+
+        </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICE -->
+    <section id="service">
+        <div class="service w-full flex justify-between p-4 mt-5">
+
+            <div class="service_left text-[17px] sm:text-[20px] md:text-lg" style="width: 50%;">
+                We Provide Best
+                Customer Experiences
+            </div>
+
+            <div class="service_right text-[17px] sm:text-[20px] md:text-lg text-end" style="width: 50%;">
+                || We ensure that our customer have the best shopping experience
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVICE CARDS -->
+    <section id="service_card">
+        <div class="service_card grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 w-full p-4 gap-2 mt-5">
+
+            <!-- FIRST CARD -->
+            <div class="cards border boder-black p-2 rounded bg-blue-300">
+
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-18">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+                </svg>
+
+                <div>
+                    <h1 class="text-xl font-bold">Original Products</h1>
+                    <p>We provide best quality produts and best clothes.</p>
+                </div>
+
+            </div>
+
+            <!-- SECOND CARD -->
+            <div class="cards border boder-black p-2 rounded bg-blue-200">
+
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-18">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M15.182 15.182a4.5 4.5 0 0 1-6.364 0M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Z" />
+                </svg>
+
+
+                <div>
+                    <h1 class="text-xl font-bold">Satisfaction Guarantee</h1>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+                </div>
+
+            </div>
+
+
+            <!-- THIRD CARD -->
+            <div class="cards border boder-black p-2 rounded bg-blue-300">
+
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-18">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m20.25 7.5-.625 10.632a2.25 2.25 0 0 1-2.247 2.118H6.622a2.25 2.25 0 0 1-2.247-2.118L3.75 7.5m8.25 3v6.75m0 0-3-3m3 3 3-3M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125Z" />
+                </svg>
+
+
+                <div>
+                    <h1 class="text-xl font-bold">New Arrival Everyday</h1>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+                </div>
+
+            </div>
+
+
+            <!-- FOURTH CARD -->
+            <div class="cards border boder-black p-2 rounded bg-blue-200">
+
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-18">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+                </svg>
+
+
+                <div>
+                    <h1 class="text-xl font-bold">Fast & Free Shipping</h1>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <!-- NEW ARRIVALS -->
+    <section id="arrival" class="p-4 mt-15">
+
+        <div class="arrival_head ">
+            <h1 class="text-2xl font-bold">New Arrivals</h1>
+        </div>
+
+        <div class="arrival flex justify-between flex-wrap  gap-4  mt-10">
+
+            <!-- CARD ONE -->
+            <div class="arrival_card">
+                <img src="./images/PANTS AND T-SHIRTS/product1.jpg" alt="">
+                <button class="border border-black bg-white text-black p-2 rounded">Shop Now➜</button>
+            </div>
+            <!--//-->
+
+            <!-- CARD TOW -->
+            <div class="arrival_card">
+                <img src="./images/PANTS AND T-SHIRTS/product2.jpg" alt="">
+                <button class="border border-black bg-white text-black p-2 rounded">Shop Now➜</button>
+            </div>
+            <!--//-->
+
+            <!-- CARD THREE -->
+            <div class="arrival_card">
+                <img src="./images/PANTS AND T-SHIRTS/product3.jpg" alt="">
+                <button class="border border-black bg-white text-black p-2 rounded">Shop Now➜</button>
+            </div>
+            <!--//-->
+
+            <!-- CARD FOUR -->
+            <div class="arrival_card">
+                <img src="./images/PANTS AND T-SHIRTS/product4.jpg" alt="">
+                <button class="border border-black bg-white text-black p-2 rounded">Shop Now➜</button>
+            </div>
+            <!--//-->
+
+
+        </div>
+
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products">
+
+        <div class="pro-heading p-4">
+            <h1 class="text-2xl font-bold">Most Wanted</h1>
+        </div>
+
+        <div class="products p-4 flex gap-4">
+
+            <!-- PRODUCT ONE -->
+            <div class="product">
+                <img class="product-img"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/n8.jpg" alt="">
+
+                <p class="sale">Sale</p>
+
+                <img class="like-button"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/blackheart.png" alt="">
+            </div>
+            <!----->
+
+            <!-- PRODUCT TWO -->
+            <div class="product">
+                <img class="product-img"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f1.jpg" alt="">
+
+                <p class="sale">Sale</p>
+
+                <img class="like-button"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/blackheart.png" alt="">
+            </div>
+            <!----->
+
+            <!-- PRODUCT THREE -->
+            <div class="product">
+                <img class="product-img"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/n1.jpg" alt="">
+
+                <p class="sale">Sale</p>
+
+                <img class="like-button"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/blackheart.png" alt="">
+            </div>
+            <!----->
+
+            <!-- PRODUCT FOUR -->
+            <div class="product">
+                <img class="product-img"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/n7.jpg" alt="">
+
+                <p class="sale">Sale</p>
+
+                <img class="like-button"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/blackheart.png" alt="">
+            </div>
+            <!----->
+
+            <!-- PRODUCT FIVE -->
+            <div class="product">
+                <img class="product-img"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/n3.jpg" alt="">
+
+                <p class="sale">Sale</p>
+
+                <img class="like-button"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/blackheart.png" alt="">
+            </div>
+            <!----->
+
+            <!-- PRODUCT SIX -->
+            <div class="product">
+                <img class="product-img" src="./images/PANTS AND T-SHIRTS/pant5.jpg" alt="">
+
+                <p class="sale">Sale</p>
+
+                <img class="like-button"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/blackheart.png" alt="">
+            </div>
+            <!----->
+
+            <!-- PRODUCT SEVEN -->
+            <div class="product">
+                <img class="product-img"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f7.jpg" alt="">
+
+                <p class="sale">Sale</p>
+
+                <img class="like-button"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/blackheart.png" alt="">
+            </div>
+            <!----->
+
+
+            <!-- PRODUCT EIGTH -->
+            <div class="product">
+                <img class="product-img"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/n4.jpg" alt="">
+
+                <p class="sale">Sale</p>
+
+                <img class="like-button"
+                    src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/icons/blackheart.png" alt="">
+            </div>
+            <!----->
+
+        </div>
+
+    </section>
+
+    <!-- POR BRANDS -->
+    <section id="pro_brands">
+        <div class="marquee-container border-y border-black">
+            <div class="track">
+                <img src="./images/BRANDS/brand1.png" alt="Brand 1">
+                <img src="./images/BRANDS/barnd2.png" alt="Brand 2">
+                <img src="./images/BRANDS/barnd3.png" alt="Brand 3">
+                <img src="./images/BRANDS/barnd4.png" alt="Brand 4">
+                <img src="./images/BRANDS/barnd5.png" alt="Brand 5">
+                <img src="./images/BRANDS/brand6.png" alt="Brand 6">
+            </div>
+
+            <div class="track">
+                <img src="./images/BRANDS/brand1.png" alt="Brand 1">
+                <img src="./images/BRANDS/barnd2.png" alt="Brand 2">
+                <img src="./images/BRANDS/barnd3.png" alt="Brand 3">
+                <img src="./images/BRANDS/barnd4.png" alt="Brand 4">
+                <img src="./images/BRANDS/barnd5.png" alt="Brand 5">
+                <img src="./images/BRANDS/brand6.png" alt="Brand 6">
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFER SECTION -->
+    <section id="offer">
+
+        <div class="offer bg-blue-100 flex flex-col md:flex-row gap-5 justify-evenly items-center">
+
+            <img class="rounded" src="./images/monsoon.jpeg" alt="">
+
+            <div class="offer_text">
+                <h1 class="font-bold text-blue-500">The biggest Sale has Started</h1>
+                <p class="font-bold">Get some Enjoy the Monsoon</p>
+                <button class="border p-1 rounded-4xl border-black">ShopNow</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JOIN US -->
+    <section id="join_us">
+
+        <div class="join_us bg-indigo-300 text-blue-800 h-auto w-full mt-10 p-4 flex flex-col gap-4">
+            <div class="heading_join">
+                <h1 class="text-3xl font-bold">Nostra</h1>
+            </div>
+            <div class="flex items-center-safe gap-3 text-black flex-wrap">
+                <h1 class="text-2xl font-bold">JOIN US TO GET UPDATED</h1>
+                <button class="border p-1 rounded-3xl border-black ">JOIN NOW</button>
+            </div>
+            <div class="join__follow text-white text-xl font-bold">
+                <span>Follow Us On:</span>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+
+            <div class="">
+                @Notra.com
+            </div>
+        </div>
+    </section>
+
+    <!-- LINKING JAVASCRIPT -->
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

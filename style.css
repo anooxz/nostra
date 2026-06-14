@@ -1,0 +1,348 @@
+@import "tailwindcss";
+
+body {
+    font-family: "Poppins";
+    background-color: #FFFFFF;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* POPUP NAV */
+.popup_nav {
+    width: 100%;
+}
+
+.popup_nav h1 {
+    font-family: "Poppins";
+    font-weight: 600;
+}
+
+/* NAVBAR */
+
+nav {
+    background-color: #FFFFFF;
+    color: rgb(55, 26, 160);
+    top: 0;
+    position: sticky;
+    z-index: 50;
+    width: 100%;
+}
+
+ul li {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+ul li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+
+    width: 0;
+    height: 3px;
+    background: linear-gradient(to right, #020024, #090979, #00D4FF);
+
+    transition: 0.5s;
+}
+
+ul li:hover::after {
+    width: 100%;
+}
+
+.activeElem {
+    border-bottom: 3px solid #24f703;
+
+
+}
+
+.activeElem:hover {
+    border-color: transparent;
+    transition: 0.2s ease;
+}
+
+/* SIDE_NAV */
+.side_nav{
+    z-index: 99;
+    position: fixed;
+    top: 0;
+    left: 0%;
+    width: 50%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    left: -50%;
+}
+
+/* HERO SECTION */
+
+.hero_container {
+    position: relative;
+}
+
+.hero_container img {
+    width: 100%;
+    height: 65vh;
+    object-fit: cover;
+}
+
+.hero_heading {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 100%;
+    text-align: center;
+}
+
+
+.arrival_card {
+    flex-basis: 20%;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.arrival_card img {
+    border-radius: 5px;
+    transition: 0.3s;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.arrival_card button {
+    position: absolute;
+    bottom: 20px;
+    right: 2pc;
+    border-radius: 20px;
+    display: none;
+    width: 120px;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+.arrival_card button:hover {
+    background: linear-gradient(to left, rgba(0, 0, 255, 0.552), rgb(238, 108, 108));
+    transition: 0.2s linear;
+}
+
+.arrival_card:hover img {
+    filter: brightness(50%);
+}
+
+
+.arrival_card:hover button {
+    display: block;
+}
+
+.arrival_card::after {
+    content: "New Arival";
+    position: absolute;
+    flex-basis: max-content;
+    height: max-content;
+    padding: 2px;
+    padding: 0px 5px;
+    background-color: #00D4FF;
+    top: 10px;
+    left: 7px;
+    border-radius: 10px;
+
+}
+
+/* PRODUCTS SECTION */
+.products {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 16px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+}
+
+/* hide scrollbar (modern way) */
+.products::-webkit-scrollbar {
+    display: none;
+}
+
+.product {
+    flex: 0 0 auto;
+    width: 220px;
+    position: relative;
+}
+
+.product-img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.sale {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 12px;
+    background: #004af8;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+
+.like-button {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    bottom: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+/* SECTION */
+#pro_brands {
+    overflow: hidden;
+}
+
+
+#pro_brands {
+    overflow: hidden;
+    width: 100%;
+    background-color: #fff;
+    padding: 30px 0;
+}
+
+.marquee-container {
+    display: flex;
+    width: max-content;
+}
+
+.track {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* Adjust '10s' to make it faster or slower */
+    animation: scroll 10s linear infinite;
+}
+
+.track img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    /* Creates perfect spacing around logos */
+    margin: 0 40px;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        /* Moves the entire length of one track, causing a seamless reset */
+        transform: translateX(-100%);
+    }
+}
+
+/* OFFER SECTION */
+
+.offer {
+    height: max-content;
+    padding: 10px;
+    border: solid 1px black;
+    font-family: "Black Ops One", system-ui;
+    font-size: 3vw;
+    transition: 0.8s ease;
+}
+
+.offer button:hover, .join_us button:hover{
+    background-color: #004af8;
+    color: white;
+    transition: 0.6s ease;
+}
+
+.offer img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ------------------------------------- */
+@media screen and (max-width:766px) {
+
+    .offer {
+        font-size: 6vw;
+    }
+
+    .arrival_card {
+        flex-basis: 40%;
+    }
+
+    .arrival_card::after {
+        content: "";
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        padding: 2px;
+        padding: 0px 5px;
+        background-color: #00D4FF;
+        top: 10px;
+        left: 7px;
+        border-radius: 10px;
+    }
+
+
+}
+
+
+
+@media screen and (min-width:(765px)) {}
+
+/* COLLECTION */
+
+#collection{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.collection{
+    display: flex;
+    gap: 20px;
+}
+
+.collection_left{
+    width: 25%;
+    background-color: #f6f6f6d5;
+}
+
+.collection_right{
+    width: 75%;
+    background-color: #f6f6f6d5;
+}
+
+#search{
+    width: 60%;
+}
+
+.search_icon{
+    width: 40%;
+}
+
+input:focus{
+    outline: none;
+}
+
+/* PRODUCT */
+
+.products_sec img{
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product_sec{
+    overflow: hidden;
+}

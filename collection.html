@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOSTRA</title>
+
+    <!-- LINKING STYLE.CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- LINKING ICON -->
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/9128/9128940.png">
+
+    <!-- LINKING GOOLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ole&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+
+    <!-- LIMKING TAILWIND CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+
+    <!-- LINKING FONTAWSOME CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        referrerpolicy="no-referrer" />
+
+    <!-- LINKING JAVASCRIPT -->
+    <script defer src="script.js"></script>
+
+</head>
+
+<body style="height: 93vh">
+
+    <!-- POPUP NAV -->
+    <section class="popup_nav text-center bg-indigo-700 flex justify-evenly text-white gap-3 items-center p-2"
+        id="popup_nav">
+
+        <h1 class="m-0 text-center text-sm md:text-3xl">Sign Up and </h1>
+
+        <b class="text-sm md:text-3xl font-bold">GET 20% OFF</b>
+
+        <button
+            class="text-sm md:text-2xl cursor-pointer border-2 hover:bg-amber-300 transition-all duration-300 border-black p-1 rounded-2xl font-bold"><a
+                href="singup.html">SING UP</a></button>
+
+        <SPAN class="text-sm md:text-2xl cursor-pointer font-bold hover:text-blue-500" id="close-popup">X</SPAN>
+
+    </section>
+
+    <!-- NAV BAR -->
+    <nav class="flex justify-between p-4 items-center" id="navbar">
+
+        <div>
+            <h1 class="text-2xl font-bold">Nostra</h1>
+        </div>
+
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="size-8 flex  md:hidden">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+
+        <ul class="hidden md:flex gap-8 text-black">
+            <li><a href="index.html">Home</a></li>
+            <li class="activeElem "><a href="collection.html">Collections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+    </nav>
+
+    <section id="collection">
+        <div class="collection">
+
+            <!-- COLLECTION_LEFT -->
+            <div class="collection_left p-4 overflow-auto">
+
+                <h1 class="text-3xl font-bold mb-4">Occasion</h1>
+
+                <form class="flex flex-col gap-3 text-2xl font-bold">
+
+                    <!-- FIRST SECTION -->
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        Summer
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        Party
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        Beach
+                    </label>
+                    <!------>
+
+                    <!-- TWO SECTION -->
+                    <h1 class="text-3xl font-bold mb-4 mt-5">Colors</h1>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        Red
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        Green
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        Blue
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        Black
+                    </label>
+                    <!------>
+
+                    <!-- THIRD SECTION -->
+                    <h1 class="text-3xl font-bold mb-4 mt-5">Arrivals</h1>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        New
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        Old
+                    </label>
+                    <!------>
+
+                </form>
+
+            </div>
+            <!----->
+
+            <!-- COLLECTION_RIGHT -->
+            <div class="collection_right p-4">
+
+                <form action="" class="border border-black w-full rounded-xl flex items-center justify-between">
+                    <input class="p-1.5 rounded-xl" type="search" name="" id="search">
+                    <div class="search_icon flex justify-end">
+                    <i class="hello fa-solid fa-magnifying-glass mr-0.5"></i>
+                    </div>
+                </form>
+
+
+                <div id="products_sec">
+
+                    <div class="products_sec grid grid-cols-3 gap-3 mt-7">
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f1.jpg" alt="">
+                        </div>
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f2.jpg" alt="">
+                        </div>
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f3.jpg" alt="">
+                        </div>
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f4.jpg" alt="">
+                        </div>
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f5.jpg" alt="">
+                        </div>
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f6.jpg" alt="">
+                        </div>
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f3.jpg" alt="">
+                        </div>
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f6.jpg" alt="">
+                        </div>
+
+                        <div class="product_sec">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f1.jpg" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+                <!----->
+
+            </div>
+
+
+
+        </div>
+    </section>
+
+</body>
+
+</html>
