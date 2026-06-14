@@ -6,209 +6,255 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NOSTRA</title>
 
-    <!-- LINKING STYLE.CSS -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- LINKING ICON -->
     <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/9128/9128940.png">
 
-    <!-- LINKING GOOLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Ole&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-        rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ole&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
 
-    <!-- LIMKING TAILWIND CSS -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" referrerpolicy="no-referrer" />
 
+    <style>
+        /* Product card name label */
+        .product_sec .product_name {
+            font-size: 14px;
+            font-weight: 600;
+            text-align: center;
+            margin-top: 6px;
+            color: #1e293b;
+        }
 
+        /* Hide filtered-out products */
+        .product_sec.hidden {
+            display: none;
+        }
 
-    <!-- LINKING FONTAWSOME CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        referrerpolicy="no-referrer" />
-
-    <!-- LINKING JAVASCRIPT -->
-    <script defer src="script.js"></script>
-
+        /* No results message */
+        #no_results {
+            display: none;
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 16px;
+        }
+    </style>
 </head>
 
 <body style="height: 93vh">
 
     <!-- POPUP NAV -->
-    <section class="popup_nav text-center bg-indigo-700 flex justify-evenly text-white gap-3 items-center p-2"
-        id="popup_nav">
-
+    <section class="popup_nav text-center bg-indigo-700 flex justify-evenly text-white gap-3 items-center p-2" id="popup_nav">
         <h1 class="m-0 text-center text-sm md:text-3xl">Sign Up and </h1>
-
         <b class="text-sm md:text-3xl font-bold">GET 20% OFF</b>
-
-        <button
-            class="text-sm md:text-2xl cursor-pointer border-2 hover:bg-amber-300 transition-all duration-300 border-black p-1 rounded-2xl font-bold"><a
-                href="singup.html">SING UP</a></button>
-
-        <SPAN class="text-sm md:text-2xl cursor-pointer font-bold hover:text-blue-500" id="close-popup">X</SPAN>
-
+        <button class="text-sm md:text-2xl cursor-pointer border-2 hover:bg-amber-300 transition-all duration-300 border-black p-1 rounded-2xl font-bold">
+            <a href="singup.html">SIGN UP</a>
+        </button>
+        <span class="text-sm md:text-2xl cursor-pointer font-bold hover:text-blue-500" id="close-popup">X</span>
     </section>
 
     <!-- NAV BAR -->
     <nav class="flex justify-between p-4 items-center" id="navbar">
-
         <div>
             <h1 class="text-2xl font-bold">Nostra</h1>
         </div>
 
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
-            class="size-8 flex  md:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-8 flex md:hidden">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
         </svg>
 
-
         <ul class="hidden md:flex gap-8 text-black">
             <li><a href="index.html">Home</a></li>
-            <li class="activeElem "><a href="collection.html">Collections</a></li>
+            <li class="activeElem"><a href="collection.html">Collections</a></li>
             <li><a href="contact.html">Contact Us</a></li>
         </ul>
-
     </nav>
 
     <section id="collection">
         <div class="collection">
 
-            <!-- COLLECTION_LEFT -->
+            <!-- COLLECTION_LEFT (Filters) -->
             <div class="collection_left p-4 overflow-auto">
 
                 <h1 class="text-3xl font-bold mb-4">Occasion</h1>
 
-                <form class="flex flex-col gap-3 text-2xl font-bold">
+                <form class="flex flex-col gap-3 text-2xl font-bold" id="filter_form">
 
-                    <!-- FIRST SECTION -->
+                    <!-- OCCASION -->
                     <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        Summer
+                        <input type="checkbox" class="filter_checkbox" value="summer"> Summer
+                    </label>
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox" class="filter_checkbox" value="party"> Party
+                    </label>
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox" class="filter_checkbox" value="beach"> Beach
                     </label>
 
-                    <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        Party
-                    </label>
-
-                    <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        Beach
-                    </label>
-                    <!------>
-
-                    <!-- TWO SECTION -->
+                    <!-- COLORS -->
                     <h1 class="text-3xl font-bold mb-4 mt-5">Colors</h1>
-
                     <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        Red
+                        <input type="checkbox" class="filter_checkbox" value="red"> Red
+                    </label>
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox" class="filter_checkbox" value="green"> Green
+                    </label>
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox" class="filter_checkbox" value="blue"> Blue
+                    </label>
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox" class="filter_checkbox" value="black"> Black
                     </label>
 
-                    <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        Green
-                    </label>
-
-                    <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        Blue
-                    </label>
-
-                    <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        Black
-                    </label>
-                    <!------>
-
-                    <!-- THIRD SECTION -->
+                    <!-- ARRIVALS -->
                     <h1 class="text-3xl font-bold mb-4 mt-5">Arrivals</h1>
-
                     <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        New
+                        <input type="checkbox" class="filter_checkbox" value="new"> New
                     </label>
-
                     <label class="flex items-center gap-2">
-                        <input type="checkbox">
-                        Old
+                        <input type="checkbox" class="filter_checkbox" value="old"> Old
                     </label>
-                    <!------>
 
                 </form>
 
             </div>
-            <!----->
 
-            <!-- COLLECTION_RIGHT -->
+            <!-- COLLECTION_RIGHT (Products) -->
             <div class="collection_right p-4">
 
-                <form action="" class="border border-black w-full rounded-xl flex items-center justify-between">
-                    <input class="p-1.5 rounded-xl" type="search" name="" id="search">
+                <!-- SEARCH BAR -->
+                <form action="" class="border border-black w-full rounded-xl flex items-center justify-between" onsubmit="return false;">
+                    <input class="p-1.5 rounded-xl w-full outline-none" type="text" id="search" placeholder="Search products...">
                     <div class="search_icon flex justify-end">
-                    <i class="hello fa-solid fa-magnifying-glass mr-0.5"></i>
+                        <i class="hello fa-solid fa-magnifying-glass mr-0.5"></i>
                     </div>
                 </form>
 
-
+                <!-- PRODUCTS GRID -->
                 <div id="products_sec">
+                    <div class="products_sec grid grid-cols-3 gap-3 mt-7" id="products_grid">
 
-                    <div class="products_sec grid grid-cols-3 gap-3 mt-7">
+                        <!--
+                            Each product has:
+                            - data-tags: space-separated list of matching filter values
+                            - data-name: the product name (also used for search matching)
+                            Checkbox values must exactly match one or more tags in data-tags.
+                        -->
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f1.jpg" alt="">
+                        <div class="product_sec" data-tags="summer red new" data-name="Summer Red Dress">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f1.jpg" alt="Summer Red Dress">
+                            <p class="product_name">Summer Red Dress</p>
                         </div>
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f2.jpg" alt="">
+                        <div class="product_sec" data-tags="party blue new" data-name="Party Blue Gown">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f2.jpg" alt="Party Blue Gown">
+                            <p class="product_name">Party Blue Gown</p>
                         </div>
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f3.jpg" alt="">
+                        <div class="product_sec" data-tags="beach green old" data-name="Beach Green Set">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f3.jpg" alt="Beach Green Set">
+                            <p class="product_name">Beach Green Set</p>
                         </div>
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f4.jpg" alt="">
+                        <div class="product_sec" data-tags="summer black new" data-name="Summer Black Top">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f4.jpg" alt="Summer Black Top">
+                            <p class="product_name">Summer Black Top</p>
                         </div>
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f5.jpg" alt="">
+                        <div class="product_sec" data-tags="party red old" data-name="Party Red Skirt">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f5.jpg" alt="Party Red Skirt">
+                            <p class="product_name">Party Red Skirt</p>
                         </div>
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f6.jpg" alt="">
+                        <div class="product_sec" data-tags="beach blue new" data-name="Beach Blue Wrap">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f6.jpg" alt="Beach Blue Wrap">
+                            <p class="product_name">Beach Blue Wrap</p>
                         </div>
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f3.jpg" alt="">
+                        <div class="product_sec" data-tags="beach green new" data-name="Beach Green Floral">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f3.jpg" alt="Beach Green Floral">
+                            <p class="product_name">Beach Green Floral</p>
                         </div>
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f6.jpg" alt="">
+                        <div class="product_sec" data-tags="party blue old" data-name="Party Blue Mini">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f6.jpg" alt="Party Blue Mini">
+                            <p class="product_name">Party Blue Mini</p>
                         </div>
 
-                        <div class="product_sec">
-                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f1.jpg" alt="">
+                        <div class="product_sec" data-tags="summer red old" data-name="Summer Red Maxi">
+                            <img src="https://errormakesclever.github.io/Nostra-Ecommerce-Js/img/products/f1.jpg" alt="Summer Red Maxi">
+                            <p class="product_name">Summer Red Maxi</p>
                         </div>
+
+                        <!-- No results message -->
+                        <div id="no_results">No products match your filters.</div>
 
                     </div>
-
                 </div>
-                <!----->
 
             </div>
-
-
 
         </div>
     </section>
 
-</body>
+    <script defer src="script.js"></script>
 
+    <script>
+        // ─── FILTER + SEARCH LOGIC ───────────────────────────────────────────────
+
+        const checkboxes = document.querySelectorAll('.filter_checkbox');
+        const searchInput = document.getElementById('search');
+        const products = document.querySelectorAll('.product_sec');
+        const noResults = document.getElementById('no_results');
+
+        function applyFilters() {
+            // Collect all checked filter values
+            const checked = [...checkboxes]
+                .filter(cb => cb.checked)
+                .map(cb => cb.value.toLowerCase());
+
+            // Get search query
+            const query = searchInput.value.toLowerCase().trim();
+
+            let visibleCount = 0;
+
+            products.forEach(product => {
+                const tags = product.dataset.tags ? product.dataset.tags.toLowerCase().split(' ') : [];
+                const name = product.dataset.name ? product.dataset.name.toLowerCase() : '';
+
+                // Checkbox match: if any checkboxes are checked, ALL checked values must be in this product's tags
+                const matchesCheckbox = checked.length === 0 || checked.every(val => tags.includes(val));
+
+                // Search match: query must appear in name or any tag
+                const matchesSearch = query === '' || name.includes(query) || tags.some(tag => tag.includes(query));
+
+                if (matchesCheckbox && matchesSearch) {
+                    product.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    product.classList.add('hidden');
+                }
+            });
+
+            // Show/hide "no results" message
+            noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+        }
+
+        // Attach listeners
+        checkboxes.forEach(cb => cb.addEventListener('change', applyFilters));
+        searchInput.addEventListener('input', applyFilters);
+
+        // ─── POPUP CLOSE ─────────────────────────────────────────────────────────
+        const closeBtn = document.getElementById('close-popup');
+        if (closeBtn) {
+            closeBtn.addEventListener('click', () => {
+                document.getElementById('popup_nav').style.display = 'none';
+            });
+        }
+    </script>
+
+</body>
 </html>
